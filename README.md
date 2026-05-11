@@ -78,7 +78,7 @@ lib/
 ## Clone Repository
 
 ```bash
-git clone <your-repo-link>
+git clone <https://github.com/Harshvardhan-bajpai/E-Book-Player>
 ```
 
 ---
@@ -132,64 +132,6 @@ dependencies:
 
   flutter_riverpod:
 ```
-
----
-
-# ⚠ Important Notes
-
-This project is currently optimized mainly for Android devices.
-
-Flutter Web is not fully supported because web browsers restrict direct local filesystem path access.
-
-For best results:
-
-* Use a physical Android device
-* Disable aggressive battery optimization
-* Test background playback behavior properly
-
----
-
-# 🧠 What I Learned Building This
-
-This project helped me understand:
-
-* Flutter app architecture
-* Android media playback systems
-* Local file handling
-* SQLite persistence
-* Audio state management
-* Background playback challenges
-* Android build tooling & Gradle issues
-
----
-
-# 🔮 Future Improvements
-
-Planned features:
-
-* Notification playback controls
-* Sleep timer
-* Bookmarks
-* Folder scanning
-* Cover art extraction
-* Recent books section
-* Better UI animations
-* Bluetooth controls
-* Android Auto support
-
----
-
-# 📸 Screenshots
-
-(Add screenshots here later)
-
----
-
-# 📄 License
-
-This project is for learning and personal development purposes.
-
----
 
 # 👨‍💻 Author
 
